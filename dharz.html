@@ -1,0 +1,214 @@
+```jsx
+// Dharz Creation - Luxury Handmade Accessories Website
+// React + Tailwind CSS
+
+export default function DharzCreation() {
+  const categories = [
+    "Bracelets",
+    "Beads",
+    "Charms",
+    "Resin Keychains",
+    "Flower Bouquets",
+    "Customized Gifts",
+    "New Arrivals",
+    "Best Sellers",
+    "Gift Collections",
+    "Festival Specials",
+  ];
+
+  return (
+    <div className="bg-[#FFF8F2] text-gray-800">
+
+      {/* HERO SECTION */}
+      <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-[#FFD6E0] via-[#D8BFD8] to-[#B76E79] text-center px-6">
+        <div>
+          <h1 className="text-6xl font-bold text-white mb-6">
+            Handcrafted Treasures Made with Love
+          </h1>
+
+          <p className="text-xl text-white max-w-3xl mx-auto mb-8">
+            Unique Bracelets, Resin Art, Bouquets & Personalized Gifts
+            Designed to Make Every Moment Special.
+          </p>
+
+          <div className="space-x-4">
+            <button className="bg-[#D4AF37] px-8 py-3 rounded-full text-white font-semibold hover:scale-105 transition">
+              Shop Now
+            </button>
+
+            <button className="bg-white px-8 py-3 rounded-full text-[#B76E79] font-semibold hover:scale-105 transition">
+              Customize Your Order
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* CATEGORY SECTION */}
+      <section className="py-20 px-8">
+        <h2 className="text-4xl font-bold text-center mb-12 text-[#B76E79]">
+          Shop By Category
+        </h2>
+
+        <div className="grid md:grid-cols-5 gap-6">
+          {categories.map((item) => (
+            <div
+              key={item}
+              className="bg-white rounded-3xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-2 transition"
+            >
+              <h3 className="text-xl font-semibold text-center">{item}</h3>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* FEATURES */}
+      <section className="py-20 bg-white">
+        <h2 className="text-4xl font-bold text-center text-[#B76E79] mb-10">
+          Why Choose Dharz Creation?
+        </h2>
+
+        <div className="grid md:grid-cols-5 gap-6 text-center px-8">
+          <div>🔒 Secure Payments</div>
+          <div>❤️ Handmade with Love</div>
+          <div>🚚 Fast Shipping</div>
+          <div>🔄 Easy Returns</div>
+          <div>💬 24/7 Support</div>
+        </div>
+      </section>
+
+      {/* BEST SELLERS */}
+      <section className="py-20 px-8">
+        <h2 className="text-4xl font-bold text-center mb-12 text-[#B76E79]">
+          Best Sellers
+        </h2>
+
+        <div className="grid md:grid-cols-4 gap-8">
+          {[1,2,3,4].map((item) => (
+            <div
+              key={item}
+              className="bg-white rounded-3xl overflow-hidden shadow-lg"
+            >
+              <img
+                src={`https://picsum.photos/400/400?random=${item}`}
+                alt="Product"
+                className="w-full h-72 object-cover"
+              />
+
+              <div className="p-5">
+                <h3 className="font-semibold text-lg">
+                  Handmade Bracelet
+                </h3>
+
+                <p className="text-[#B76E79] font-bold mt-2">
+                  ₹499
+                </p>
+
+                <button className="w-full mt-4 bg-[#D4AF37] text-white py-2 rounded-xl">
+                  Add To Cart
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ABOUT */}
+      <section className="py-20 bg-[#FFD6E0] px-10">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-[#B76E79] mb-6">
+            About Dharz Creation
+          </h2>
+
+          <p className="text-lg">
+            Dharz Creation was founded with a passion for crafting
+            beautiful handmade accessories and gifts that bring happiness
+            to every customer. Every item is carefully designed and
+            handcrafted with creativity, attention to detail and love.
+          </p>
+        </div>
+      </section>
+
+      {/* TESTIMONIALS */}
+      <section className="py-20 px-8">
+        <h2 className="text-4xl font-bold text-center text-[#B76E79] mb-12">
+          Happy Customers
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-white shadow-lg rounded-3xl p-6">
+            ⭐⭐⭐⭐⭐
+            <p className="mt-4">
+              Beautiful bracelet and amazing quality.
+            </p>
+          </div>
+
+          <div className="bg-white shadow-lg rounded-3xl p-6">
+            ⭐⭐⭐⭐⭐
+            <p className="mt-4">
+              Customized keychain came exactly as expected.
+            </p>
+          </div>
+
+          <div className="bg-white shadow-lg rounded-3xl p-6">
+            ⭐⭐⭐⭐⭐
+            <p className="mt-4">
+              Gorgeous bouquet gift packaging.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* NEWSLETTER */}
+      <section className="py-20 bg-[#D8BFD8] text-center">
+        <h2 className="text-4xl font-bold text-white">
+          Join The Dharz Family
+        </h2>
+
+        <p className="text-white mt-4">
+          Get exclusive offers, new arrivals and discounts.
+        </p>
+
+        <div className="mt-8 flex justify-center">
+          <input
+            type="email"
+            placeholder="Enter Email"
+            className="p-4 rounded-l-xl w-80"
+          />
+
+          <button className="bg-[#D4AF37] text-white px-8 rounded-r-xl">
+            Subscribe
+          </button>
+        </div>
+      </section>
+
+      {/* CHATBOT */}
+      <div className="fixed bottom-6 right-6">
+        <button className="bg-[#B76E79] text-white px-6 py-4 rounded-full shadow-2xl">
+          💬 Chat Assistant
+        </button>
+      </div>
+
+      {/* FOOTER */}
+      <footer className="bg-[#B76E79] text-white py-10">
+        <div className="text-center">
+          <h3 className="text-2xl font-bold">
+            Dharz Creation
+          </h3>
+
+          <p className="mt-4">
+            Handmade Gifts • Bracelets • Resin Art • Bouquets
+          </p>
+
+          <div className="mt-6 space-x-6">
+            <a href="#">About</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Return Policy</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
+```
